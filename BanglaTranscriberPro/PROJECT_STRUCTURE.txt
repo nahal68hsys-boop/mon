@@ -1,0 +1,39 @@
+BanglaTranscriberPro/
+├── assets/                         # ffmpeg.exe and icon.ico are supplied separately
+├── core/
+│   ├── audio_processor.py
+│   ├── exporter.py
+│   ├── model_manager.py
+│   ├── model_registry.py
+│   ├── transcriber.py
+│   └── backends/                   # model runtime adapters
+├── security/                       # HWID, offline license, trial store
+├── ui/
+│   ├── main_window.py
+│   ├── activation_dialog.py
+│   ├── download_dialog.py
+│   └── model_dialog.py
+├── keygen_admin/                   # private signing tool; keep private key safe
+├── tools/                          # model catalog CLI and conversion utility
+├── tests/
+├── scripts/
+│   ├── build_windows.ps1
+│   ├── build_installer.ps1
+│   ├── verify_release.py
+│   └── generate_package_notices.py
+├── hooks/
+│   └── hook-tkinterdnd2.py
+├── installer/
+│   └── BanglaTranscriberPro.iss
+├── .github/workflows/windows-build.yml
+├── model_catalog.json
+├── config.py
+├── main.py
+├── build_exe.py
+├── version_info.txt
+├── requirements*.txt
+├── README.md
+├── MODEL_INDEPENDENT_ARCHITECTURE.md
+├── PATH2_DESKTOP_UI.md
+├── PATH3_WINDOWS_RELEASE.md
+└── THIRD_PARTY_NOTICES.md

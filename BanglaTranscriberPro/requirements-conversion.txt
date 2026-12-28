@@ -1,0 +1,5 @@
+# Install only on the build/developer machine to convert Transformers models.
+-r requirements.txt
+transformers>=4.45,<6.0
+safetensors>=0.4.5,<1.0
+torch>=2.4,<3.0
